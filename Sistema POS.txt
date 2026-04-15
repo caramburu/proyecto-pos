@@ -1,3 +1,4 @@
 Funcionalidades:
 - Base
 - Ventas implementado
+- Login Implementado
